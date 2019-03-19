@@ -1,4 +1,4 @@
-### QR-Code providers
+### QR Code providers
 
 Name | Github | NuGet
 ---|---|---
